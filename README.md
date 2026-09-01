@@ -9,6 +9,7 @@
 
 *   **Agent Harnesses:** OpenCode, Hermes, OpenClaw, ZCode, Claude Code, Codex
 *   **Agent Memory:** MemPalace, Hindsight, CASS, Tantivity
+*   **Skill System:** RuleSync, Autonomous Self-Editing Git-versioned Markdown Rules
 *   **Agent Browser Engines:** Playwright, Rebrowser, Browser Use
 *   **Local Inference:**  BGE-M3 (embeddings), Qwen3.5-4B (fact extraction), PyTorch, ONNX, llama.cpp
 *   **Databases & Ingestion:** ClickHouse, Qdrant, Redpanda/Kafka, Graphitti
