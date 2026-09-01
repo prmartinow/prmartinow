@@ -10,6 +10,6 @@
 *   **Agent Harnesses:** OpenCode, Hermes, OpenClaw, ZCode, Claude Code, Codex
 *   **Agent Memory:** MemPalace, Hindsight, CASS, Tantivity
 *   **Agent Browser Engines:** Playwright, Rebrowser, Browser Use
-*   **Local Inference:**  BAAI/bge-m3 embeddings, Qwen3.5-4B-GGUF fact extraction, PyTorch, ONNX
+*   **Local Inference:**  BAAI/bge-m3 embeddings, Qwen3.5-4B-GGUF fact extraction, PyTorch, ONNX, ggml-org/llama.cpp
 *   **Databases & Ingestion:** ClickHouse, Qdrant, Redpanda/Kafka, Graphitti
 *   **DevOps:** Docker, systemd, WireGuard, Prometheus/Grafana
