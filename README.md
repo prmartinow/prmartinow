@@ -1,17 +1,17 @@
 ### What I'm Building
 
-*   **General**: I am optimizing harnesses like OpenCode and Hermes to work with my local models and memory system
-*   **[repo-analysis-workbench](https://github.com/prmartinow/repo-analysis-workbench)**: Helping agents understand code repos faster.
+*   **Generally,** I am working on AI system orchestration or architecture improvements, testing different tools and frameworks to improve my setup. Lately I am focusing on solving coordination between different agent runtimes on vm's, vps, my macbook and homelab server. The question that bugs me most is how my agents can coordinate work between themselves without losing context or building knowledge silos. Providing access to shared resources (skills, secrets, mcp servers) and constantly improving internal workflows are two other areas of research for me right now. 
+*   **[repo-analysis-workbench](https://github.com/prmartinow/repo-analysis-workbench)**: Helping agents understand code faster and at a deeper level.
 *   **[web-osint-platform](https://github.com/prmartinow/web-osint-platform)**: A platform to collect, index, label and analyze data captured around the internet.
-*   **[chatbot-cli](https://github.com/prmartinow/chatbot-cli)**: A bridge that allows ur agent to interact with a popular chatbot service.
-*   **[wispr](https://github.com/prmartinow/wispr)**: OSS replacement for super whisper or wispr flow.
+*   **[chatbot-cli](https://github.com/prmartinow/chatbot-cli)**: A bridge that allows ur agent to interact with popular chatbot web uis.
+*   **[wispr](https://github.com/prmartinow/wispr)**: OSS replacement for superwhisper or wispr flow.
 
 ### Tech Stack & Tools
 
 *   **Agent Harnesses:** OpenCode, Hermes, OpenClaw, ZCode, Claude Code, Codex
 *   **Agent Memory:** MemPalace, Hindsight, CASS, Tantivity
-*   **Skill System:** RuleSync, Autonomous Self-Editing Git-versioned Markdown Rules
+*   **Skill System:** RuleSync
 *   **Agent Browser Engines:** Playwright, Rebrowser, Browser Use
-*   **Local Inference:**  BGE-M3 (embeddings), Qwen3.5-4B (fact extraction), PyTorch, ONNX, llama.cpp
-*   **Databases & Ingestion:** ClickHouse, Qdrant, Redpanda/Kafka, Graphitti
-*   **DevOps:** Docker, systemd, WireGuard, Prometheus/Grafana
+*   **Local Inference:**  PyTorch, ONNX, llama.cpp
+*   **Databases & Ingestion:** ClickHouse, Qdrant, Redpanda/Kafka
+*   **DevOps:** Docker, systemd, WireGuard, Prometheus/Grafana, Kubernetes, Infiscal
