@@ -1,6 +1,7 @@
+**Generally,** I am working on AI system orchestration or architecture improvements, testing different tools and frameworks to improve my setup. Lately I am focusing on solving coordination between different agent runtimes on vm's, vps, my macbook and homelab server. The question that bugs me most is how my agents can coordinate work between themselves without losing context or building knowledge silos. Providing access to shared resources (skills, secrets, mcp servers) and constantly improving internal workflows are two other areas of research for me right now. 
+
 ### What I'm Building
 
-*   **Generally,** I am working on AI system orchestration or architecture improvements, testing different tools and frameworks to improve my setup. Lately I am focusing on solving coordination between different agent runtimes on vm's, vps, my macbook and homelab server. The question that bugs me most is how my agents can coordinate work between themselves without losing context or building knowledge silos. Providing access to shared resources (skills, secrets, mcp servers) and constantly improving internal workflows are two other areas of research for me right now. 
 *   **[repo-analysis-workbench](https://github.com/prmartinow/repo-analysis-workbench)**: Helping agents understand code faster and at a deeper level.
 *   **[web-osint-platform](https://github.com/prmartinow/web-osint-platform)**: A platform to collect, index, label and analyze data captured around the internet.
 *   **[chatbot-cli](https://github.com/prmartinow/chatbot-cli)**: A bridge that allows ur agent to interact with popular chatbot web uis.
