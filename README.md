@@ -8,7 +8,7 @@ Additionally, I am working on incastro, nesso and trama. incastro is a catalogue
 *   **[web-osint-platform](https://github.com/prmartinow/web-osint-platform)**: A platform to collect, index, label and analyze data captured around the internet.
 *   **[chatbot-cli](https://github.com/prmartinow/chatbot-cli)**: A bridge that allows ur agent to interact with popular chatbot web uis.
 *   **[wispr](https://github.com/prmartinow/wispr)**: OSS replacement for superwhisper or wispr flow and voice agent.
-*   **incastro, nesso and trama**: description is coming soon.
+*   **incastro, nesso and trama**: more details are coming soon.
 
 ### Tech Stack & Tools
 
